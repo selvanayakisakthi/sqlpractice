@@ -1,1 +1,1 @@
-show databases;
+create database solitonsql;
